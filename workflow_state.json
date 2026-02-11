@@ -1,0 +1,86 @@
+{
+  "workflow_name": "Marketing Team Hub",
+  "workflow_type": "manager_subagent",
+  "created_at": "2026-02-11T00:00:00Z",
+  "agents": [
+    {
+      "agent_id": "698c31848d19969a24f51705",
+      "agent_name": "Content Writer Agent",
+      "agent_type": "sub_agent",
+      "description": "Creates compelling copy for social media posts and email campaigns, adapting tone and format to platform requirements and brand voice",
+      "provider": "Anthropic",
+      "model": "claude-sonnet-4-5",
+      "temperature": 0.7,
+      "top_p": 0.95,
+      "capabilities": ["text_generation"],
+      "managed_by": "698c31f4ce4151175c186786"
+    },
+    {
+      "agent_id": "698c319f70b73cefd2b3ecbf",
+      "agent_name": "SEO Analyst Agent",
+      "agent_type": "sub_agent",
+      "description": "Analyzes content for SEO optimization, provides keyword recommendations, readability scores, and engagement predictions for both social and email content",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1,
+      "capabilities": ["analysis", "seo_optimization"],
+      "managed_by": "698c31f4ce4151175c186786"
+    },
+    {
+      "agent_id": "698c31b9ad2d5b3089ca430b",
+      "agent_name": "Graphics Generator Agent",
+      "agent_type": "sub_agent",
+      "description": "Creates visual assets including social media graphics, email headers, and promotional images based on content themes and brand requirements",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.4,
+      "top_p": 1,
+      "capabilities": ["image_generation"],
+      "image_output_config": {
+        "model": "gemini/gemini-3-pro-image-preview",
+        "credential_id": "lyzr_google"
+      },
+      "managed_by": "698c31f4ce4151175c186786"
+    },
+    {
+      "agent_id": "698c31f4ce4151175c186786",
+      "agent_name": "Marketing Coordinator",
+      "agent_type": "manager",
+      "description": "Orchestrates content creation workflow, routes requests to specialized agents based on content type, and aggregates final deliverables into cohesive marketing assets",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1,
+      "capabilities": ["workflow_orchestration", "agent_coordination"],
+      "managed_agents": [
+        {
+          "agent_id": "698c31848d19969a24f51705",
+          "agent_name": "Content Writer Agent"
+        },
+        {
+          "agent_id": "698c319f70b73cefd2b3ecbf",
+          "agent_name": "SEO Analyst Agent"
+        },
+        {
+          "agent_id": "698c31b9ad2d5b3089ca430b",
+          "agent_name": "Graphics Generator Agent"
+        }
+      ]
+    }
+  ],
+  "workflow_execution_order": [
+    "Marketing Coordinator receives request",
+    "Routes to Content Writer Agent for copy creation",
+    "Routes to SEO Analyst Agent for content optimization",
+    "Routes to Graphics Generator Agent for visual assets",
+    "Aggregates all outputs into final deliverable"
+  ],
+  "primary_agent_id": "698c31f4ce4151175c186786",
+  "response_schemas": [
+    "response_schemas/content_writer_agent_response.json",
+    "response_schemas/seo_analyst_agent_response.json",
+    "response_schemas/graphics_generator_agent_response.json",
+    "response_schemas/marketing_coordinator_response.json"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "agent_name": "Graphics Generator Agent",
+  "agent_id": "698c31b9ad2d5b3089ca430b",
+  "agent_purpose": "Generates visual assets for marketing campaigns including social media graphics and email headers",
+  "test_input": {
+    "message": "Generate a professional LinkedIn graphic for an AI product launch with blue and white colors, modern tech aesthetic"
+  },
+  "response_format": "image_output",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "response": {
+        "type": "string",
+        "description": "Text description of the generated image"
+      },
+      "module_outputs": {
+        "type": "object",
+        "properties": {
+          "artifact_files": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "file_url": {
+                  "type": "string",
+                  "description": "URL to the generated image"
+                },
+                "name": {
+                  "type": "string",
+                  "description": "Name of the image file"
+                },
+                "format_type": {
+                  "type": "string",
+                  "enum": ["image", "png", "jpg"],
+                  "description": "Format of the generated image"
+                },
+                "artifact_id": {
+                  "type": "string",
+                  "description": "Unique identifier for the artifact"
+                }
+              },
+              "required": ["file_url", "name", "format_type"]
+            }
+          }
+        },
+        "required": ["artifact_files"]
+      }
+    },
+    "required": ["response", "module_outputs"]
+  },
+  "is_actual_tested": false,
+  "note": "Image agents return artifacts in module_outputs.artifact_files with image URLs. The response field contains a description of the generated visual."
+}

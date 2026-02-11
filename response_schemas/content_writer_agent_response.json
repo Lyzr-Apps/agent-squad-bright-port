@@ -1,0 +1,82 @@
+{
+  "agent_name": "Content Writer Agent",
+  "agent_id": "698c31848d19969a24f51705",
+  "agent_purpose": "Creates compelling copy for social media posts and email campaigns",
+  "description": "Test 2: Write an email campaign for a product launch targeting Gen Z consumers, playful tone",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "summary": "string",
+      "data": {
+        "content_type": "string",
+        "platform": "string",
+        "copy": "string",
+        "subject_line": "null",
+        "hashtags": [
+          "string"
+        ],
+        "call_to_action": "string",
+        "tone": "string"
+      }
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "summary": "Sample social media post for a tech product launch with energetic, professional tone",
+      "data": {
+        "content_type": "social_media",
+        "platform": "LinkedIn",
+        "copy": "\ud83d\ude80 Exciting news! We're thrilled to introduce our latest innovation that's set to transform how teams collaborate.\n\nImagine cutting your project coordination time in half while boosting team productivity by 40%. That's exactly what our new platform delivers.\n\n\u2728 Key features:\n\u2022 Real-time collaboration tools\n\u2022 AI-powered workflow automation\n\u2022 Seamless integration with your favorite apps\n\u2022 Enterprise-grade security\n\nJoin thousands of forward-thinking companies already experiencing the difference.\n\n\ud83d\udc49 Get started with a free 14-day trial\u2014no credit card required!",
+        "subject_line": null,
+        "hashtags": [
+          "#ProductLaunch",
+          "#Productivity",
+          "#Collaboration",
+          "#Innovation",
+          "#TechNews",
+          "#BusinessTools"
+        ],
+        "call_to_action": "Get started with a free 14-day trial\u2014no credit card required!",
+        "tone": "Professional yet energetic and engaging"
+      }
+    },
+    "metadata": {
+      "agent_name": "Content Writer Agent",
+      "timestamp": "2025-01-17T10:30:00Z"
+    }
+  },
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "summary": "Sample social media post for a tech product launch with energetic, professional tone",
+      "data": {
+        "content_type": "social_media",
+        "platform": "LinkedIn",
+        "copy": "\ud83d\ude80 Exciting news! We're thrilled to introduce our latest innovation that's set to transform how teams collaborate.\n\nImagine cutting your project coordination time in half while boosting team productivity by 40%. That's exactly what our new platform delivers.\n\n\u2728 Key features:\n\u2022 Real-time collaboration tools\n\u2022 AI-powered workflow automation\n\u2022 Seamless integration with your favorite apps\n\u2022 Enterprise-grade security\n\nJoin thousands of forward-thinking companies already experiencing the difference.\n\n\ud83d\udc49 Get started with a free 14-day trial\u2014no credit card required!",
+        "subject_line": null,
+        "hashtags": [
+          "#ProductLaunch",
+          "#Productivity",
+          "#Collaboration",
+          "#Innovation",
+          "#TechNews",
+          "#BusinessTools"
+        ],
+        "call_to_action": "Get started with a free 14-day trial\u2014no credit card required!",
+        "tone": "Professional yet energetic and engaging"
+      }
+    },
+    "metadata": {
+      "agent_name": "Content Writer Agent",
+      "timestamp": "2025-01-17T10:30:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-11T07:39:55.402193",
+  "test_message_used": "Hello, provide a sample response"
+}

@@ -1,0 +1,147 @@
+{
+  "agent_name": "Marketing Coordinator (Manager)",
+  "agent_id": "698c31f4ce4151175c186786",
+  "agent_purpose": "Orchestrates the full workflow - coordinates all sub-agents and aggregates outputs",
+  "description": "Test 2: Create email campaign content for holiday sale, targeting B2C consumers, playful tone, key message: biggest discounts of the year",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "summary": "string",
+      "data": {
+        "content_type": "string",
+        "platform": "string",
+        "marketing_copy": {
+          "copy": "string",
+          "subject_line": "string",
+          "hashtags": [
+            "string"
+          ],
+          "call_to_action": "string"
+        },
+        "seo_analysis": {
+          "seo_score": "string",
+          "readability_score": "string",
+          "keyword_recommendations": [
+            "string"
+          ],
+          "optimization_suggestions": [
+            "string"
+          ]
+        },
+        "visual_assets": {
+          "description": "string",
+          "asset_type": "string"
+        },
+        "campaign_readiness": "string",
+        "next_steps": [
+          "string"
+        ]
+      }
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "summary": "This is a sample comprehensive marketing package for a Facebook social media campaign targeting young professionals. The package includes engaging marketing copy, SEO optimization analysis, and a visually compelling graphic designed to enhance campaign reach and engagement. All assets are aligned for brand consistency and campaign objectives.",
+      "data": {
+        "content_type": "social_media",
+        "platform": "Facebook",
+        "marketing_copy": {
+          "copy": "Boost your career with our free productivity toolkit! Discover the latest hacks, templates, and guides tailored for young professionals ready to excel. Download now and take the next step towards success.",
+          "subject_line": "",
+          "hashtags": [
+            "#ProductivityBoost",
+            "#CareerGrowth",
+            "#YoungProfessionals"
+          ],
+          "call_to_action": "Download your free toolkit today!"
+        },
+        "seo_analysis": {
+          "seo_score": "87/100",
+          "readability_score": "Grade 7/Flesch-Kincaid 70",
+          "keyword_recommendations": [
+            "productivity toolkit",
+            "career growth",
+            "young professionals",
+            "free career resources"
+          ],
+          "optimization_suggestions": [
+            "Consider adding a keyword to the image ALT text.",
+            "Include a question in the first line to increase engagement.",
+            "Add a direct link to the toolkit in the post above the fold."
+          ]
+        },
+        "visual_assets": {
+          "description": "A modern, eye-catching graphic featuring young professionals collaborating around a laptop, with bold text: 'Unlock Productivity \u2013 Free Toolkit Inside!' in brand colors.",
+          "asset_type": "social media graphic"
+        },
+        "campaign_readiness": "ready",
+        "next_steps": [
+          "Implement optimization suggestions for improved performance.",
+          "Schedule the post during high engagement hours for your audience.",
+          "Track clickthrough and download rates to measure campaign impact."
+        ]
+      }
+    },
+    "metadata": {
+      "agent_name": "Marketing Coordinator",
+      "timestamp": "2024-06-11T18:15:00Z"
+    }
+  },
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "summary": "This is a sample comprehensive marketing package for a Facebook social media campaign targeting young professionals. The package includes engaging marketing copy, SEO optimization analysis, and a visually compelling graphic designed to enhance campaign reach and engagement. All assets are aligned for brand consistency and campaign objectives.",
+      "data": {
+        "content_type": "social_media",
+        "platform": "Facebook",
+        "marketing_copy": {
+          "copy": "Boost your career with our free productivity toolkit! Discover the latest hacks, templates, and guides tailored for young professionals ready to excel. Download now and take the next step towards success.",
+          "subject_line": "",
+          "hashtags": [
+            "#ProductivityBoost",
+            "#CareerGrowth",
+            "#YoungProfessionals"
+          ],
+          "call_to_action": "Download your free toolkit today!"
+        },
+        "seo_analysis": {
+          "seo_score": "87/100",
+          "readability_score": "Grade 7/Flesch-Kincaid 70",
+          "keyword_recommendations": [
+            "productivity toolkit",
+            "career growth",
+            "young professionals",
+            "free career resources"
+          ],
+          "optimization_suggestions": [
+            "Consider adding a keyword to the image ALT text.",
+            "Include a question in the first line to increase engagement.",
+            "Add a direct link to the toolkit in the post above the fold."
+          ]
+        },
+        "visual_assets": {
+          "description": "A modern, eye-catching graphic featuring young professionals collaborating around a laptop, with bold text: 'Unlock Productivity \u2013 Free Toolkit Inside!' in brand colors.",
+          "asset_type": "social media graphic"
+        },
+        "campaign_readiness": "ready",
+        "next_steps": [
+          "Implement optimization suggestions for improved performance.",
+          "Schedule the post during high engagement hours for your audience.",
+          "Track clickthrough and download rates to measure campaign impact."
+        ]
+      }
+    },
+    "metadata": {
+      "agent_name": "Marketing Coordinator",
+      "timestamp": "2024-06-11T18:15:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-11T07:41:35.543620",
+  "test_message_used": "Hello, provide a sample response"
+}

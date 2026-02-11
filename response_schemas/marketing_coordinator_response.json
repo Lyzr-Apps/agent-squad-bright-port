@@ -1,0 +1,147 @@
+{
+  "agent_name": "Marketing Coordinator",
+  "agent_id": "698c31f4ce4151175c186786",
+  "agent_purpose": "Orchestrates marketing content creation workflow and coordinates specialized agents",
+  "description": "Test the Marketing Coordinator's ability to orchestrate the complete marketing workflow",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "summary": "string",
+      "data": {
+        "content_type": "string",
+        "platform": "string",
+        "marketing_copy": {
+          "copy": "string",
+          "subject_line": "string",
+          "hashtags": [
+            "string"
+          ],
+          "call_to_action": "string"
+        },
+        "seo_analysis": {
+          "seo_score": "string",
+          "readability_score": "string",
+          "keyword_recommendations": [
+            "string"
+          ],
+          "optimization_suggestions": [
+            "string"
+          ]
+        },
+        "visual_assets": {
+          "description": "string",
+          "asset_type": "string"
+        },
+        "campaign_readiness": "string",
+        "next_steps": [
+          "string"
+        ]
+      }
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "summary": "This comprehensive marketing package is designed for a LinkedIn social media campaign targeting B2B technology decision-makers. The deliverable includes a professional and insightful post written in a confident, informative tone, optimized for SEO and engagement, complemented by a clean, modern visual asset to enhance brand visibility. The package is fully campaign-ready, with all components aligned for maximum impact and strong calls to action.",
+      "data": {
+        "content_type": "social_media",
+        "platform": "LinkedIn",
+        "marketing_copy": {
+          "copy": "Unlock your organization\u2019s potential with our cloud-powered AI solutions. Drive efficiency, scale seamlessly, and empower your teams to innovate faster than ever. Ready to take your business to the next level? Discover how Fortune 500 companies are leveraging next-gen tech for real results.",
+          "subject_line": "",
+          "hashtags": [
+            "#CloudAI",
+            "#B2BInnovation",
+            "#ScalableSolutions",
+            "#NextGenTech"
+          ],
+          "call_to_action": "Contact us today to schedule your demo."
+        },
+        "seo_analysis": {
+          "seo_score": "8.5/10",
+          "readability_score": "Grade 9 (Clear for business audiences)",
+          "keyword_recommendations": [
+            "AI solutions",
+            "cloud technology",
+            "B2B innovation",
+            "enterprise efficiency"
+          ],
+          "optimization_suggestions": [
+            "Consider including a statistic or case study for greater credibility.",
+            "Add a secondary call-to-action linking directly to a whitepaper or landing page."
+          ]
+        },
+        "visual_assets": {
+          "description": "A sleek, professional LinkedIn image featuring a modern cloud graphic overlaying digital network visuals with the brand\u2019s primary colors and bold caption: 'Accelerate Innovation with Cloud AI'.",
+          "asset_type": "social media graphic"
+        },
+        "campaign_readiness": "ready",
+        "next_steps": [
+          "Publish the post during LinkedIn peak engagement hours (Tuesday-Thursday, 10am-2pm).",
+          "Monitor engagement metrics for feedback.",
+          "Follow up with direct outreach to post engagers."
+        ]
+      }
+    },
+    "metadata": {
+      "agent_name": "Marketing Coordinator",
+      "timestamp": "2024-06-10T13:45:00Z"
+    }
+  },
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "summary": "This comprehensive marketing package is designed for a LinkedIn social media campaign targeting B2B technology decision-makers. The deliverable includes a professional and insightful post written in a confident, informative tone, optimized for SEO and engagement, complemented by a clean, modern visual asset to enhance brand visibility. The package is fully campaign-ready, with all components aligned for maximum impact and strong calls to action.",
+      "data": {
+        "content_type": "social_media",
+        "platform": "LinkedIn",
+        "marketing_copy": {
+          "copy": "Unlock your organization\u2019s potential with our cloud-powered AI solutions. Drive efficiency, scale seamlessly, and empower your teams to innovate faster than ever. Ready to take your business to the next level? Discover how Fortune 500 companies are leveraging next-gen tech for real results.",
+          "subject_line": "",
+          "hashtags": [
+            "#CloudAI",
+            "#B2BInnovation",
+            "#ScalableSolutions",
+            "#NextGenTech"
+          ],
+          "call_to_action": "Contact us today to schedule your demo."
+        },
+        "seo_analysis": {
+          "seo_score": "8.5/10",
+          "readability_score": "Grade 9 (Clear for business audiences)",
+          "keyword_recommendations": [
+            "AI solutions",
+            "cloud technology",
+            "B2B innovation",
+            "enterprise efficiency"
+          ],
+          "optimization_suggestions": [
+            "Consider including a statistic or case study for greater credibility.",
+            "Add a secondary call-to-action linking directly to a whitepaper or landing page."
+          ]
+        },
+        "visual_assets": {
+          "description": "A sleek, professional LinkedIn image featuring a modern cloud graphic overlaying digital network visuals with the brand\u2019s primary colors and bold caption: 'Accelerate Innovation with Cloud AI'.",
+          "asset_type": "social media graphic"
+        },
+        "campaign_readiness": "ready",
+        "next_steps": [
+          "Publish the post during LinkedIn peak engagement hours (Tuesday-Thursday, 10am-2pm).",
+          "Monitor engagement metrics for feedback.",
+          "Follow up with direct outreach to post engagers."
+        ]
+      }
+    },
+    "metadata": {
+      "agent_name": "Marketing Coordinator",
+      "timestamp": "2024-06-10T13:45:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-11T07:38:41.978235",
+  "test_message_used": "Hello, provide a sample response"
+}

@@ -1,0 +1,103 @@
+{
+  "agent_name": "SEO Analyst Agent",
+  "agent_id": "698c319f70b73cefd2b3ecbf",
+  "agent_purpose": "Analyzes content for SEO optimization, provides keyword recommendations and engagement predictions",
+  "description": "Test 2: Provide SEO analysis for email subject line 'Limited Time: 40% Off Summer Collection' targeting B2C consumers",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "summary": "string",
+      "data": {
+        "seo_score": "string",
+        "readability_score": "string",
+        "grade_level": "string",
+        "keyword_recommendations": [
+          "string"
+        ],
+        "engagement_prediction": {
+          "predicted_engagement_rate": "string",
+          "confidence_level": "string"
+        },
+        "optimization_suggestions": [
+          "string"
+        ],
+        "platform_compliance": "string"
+      }
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "summary": "The provided marketing content is well-structured with clear messaging, appropriate keyword usage, and an effective call-to-action. However, there is room for improvement in keyword diversity and content length to maximize SEO and engagement.",
+      "data": {
+        "seo_score": "78",
+        "readability_score": "84",
+        "grade_level": "7",
+        "keyword_recommendations": [
+          "brand awareness",
+          "social media marketing",
+          "customer engagement",
+          "online presence",
+          "call to action"
+        ],
+        "engagement_prediction": {
+          "predicted_engagement_rate": "6.5%",
+          "confidence_level": "medium"
+        },
+        "optimization_suggestions": [
+          "Increase the use of targeted keywords to improve SEO ranking.",
+          "Shorten sentences and use more conversational language to lower reading grade level.",
+          "Include compelling visuals or emojis for higher social engagement (if platform allows).",
+          "Add urgency or exclusivity to the call-to-action for better response rates.",
+          "Optimize content length to match best practices for the specific platform."
+        ],
+        "platform_compliance": "compliant"
+      }
+    },
+    "metadata": {
+      "agent_name": "SEO Analyst Agent",
+      "timestamp": "2024-06-10T15:30:00Z"
+    }
+  },
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "summary": "The provided marketing content is well-structured with clear messaging, appropriate keyword usage, and an effective call-to-action. However, there is room for improvement in keyword diversity and content length to maximize SEO and engagement.",
+      "data": {
+        "seo_score": "78",
+        "readability_score": "84",
+        "grade_level": "7",
+        "keyword_recommendations": [
+          "brand awareness",
+          "social media marketing",
+          "customer engagement",
+          "online presence",
+          "call to action"
+        ],
+        "engagement_prediction": {
+          "predicted_engagement_rate": "6.5%",
+          "confidence_level": "medium"
+        },
+        "optimization_suggestions": [
+          "Increase the use of targeted keywords to improve SEO ranking.",
+          "Shorten sentences and use more conversational language to lower reading grade level.",
+          "Include compelling visuals or emojis for higher social engagement (if platform allows).",
+          "Add urgency or exclusivity to the call-to-action for better response rates.",
+          "Optimize content length to match best practices for the specific platform."
+        ],
+        "platform_compliance": "compliant"
+      }
+    },
+    "metadata": {
+      "agent_name": "SEO Analyst Agent",
+      "timestamp": "2024-06-10T15:30:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-11T07:40:08.967644",
+  "test_message_used": "Hello, provide a sample response"
+}
